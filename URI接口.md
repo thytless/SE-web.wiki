@@ -19,32 +19,32 @@
 * /manage/case/edit   
 
 ### 服务中心：Guidance  
-/home/guidance 
-/home/guidance/query   
-/manage/guidance/add  
-/manage/guidance/delete 
-/manage/guidance/edit  
+* /home/guidance 
+* /home/guidance/query   
+* /manage/guidance/add  
+* /manage/guidance/delete 
+* /manage/guidance/edit  
 
 ### 解决方案：Solution  
-/home/solution 
-/home/solution/query  
-/manage/solution/add  
-/manage/solution/delete  
-/manage/solution/edit  
+* /home/solution 
+* /home/solution/query  
+* /manage/solution/add  
+* /manage/solution/delete  
+* /manage/solution/edit  
 
 ### 联系我们：Contact  
-/home/contact  
-/home/contact/query  
-/manage/contact/add  
-/manage/contact/delete  
-/manage/contact/edit  
+* /home/contact  
+* /home/contact/query  
+* /manage/contact/add  
+* /manage/contact/delete  
+* /manage/contact/edit  
 
 ### 新闻：News  
-/home/news  
-/home/news/query  
-/manage/news/add  
-/manage/news/delete  
-/manage/news/edit  
+* /home/news  
+* /home/news/query  
+* /manage/news/add  
+* /manage/news/delete  
+* /manage/news/edit  
 
 ### 我：Me
 
