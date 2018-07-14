@@ -3,15 +3,19 @@
 ### 所有超级管理员功能URI均以/manage/critical开头
 
 ### 成功案例：Case  
-####返回所有 
+返回所有 
 /home/case  
-####根据id查询 
+
+根据id查询 
 /home/case/query 
-####输入author,name,content，后端生成id 
+
+输入author,name,content，后端生成id 
 /manage/case/add   
-####根据id删除 
+
+根据id删除 
 /manage/case/delete   
-####根据id修改，输入editor,name,content 
+
+根据id修改，输入editor,name,content 
 /manage/case/edit   
 
 ### 服务中心：Guidance  
