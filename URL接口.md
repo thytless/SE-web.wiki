@@ -24,16 +24,16 @@
 @RequestMapping(value = "/deleteSolution")  
 @RequestMapping(value = "/editSolution")  
 
-联系我们：Contact
-@RequestMapping(value = "/contact")
-@RequestMapping(value = "/queryContact")
-@RequestMapping(value = "/addContact")
-@RequestMapping(value = "/deleteContact")
-@RequestMapping(value = "/editContact")
+联系我们：Contact  
+@RequestMapping(value = "/contact")  
+@RequestMapping(value = "/queryContact")  
+@RequestMapping(value = "/addContact")  
+@RequestMapping(value = "/deleteContact")  
+@RequestMapping(value = "/editContact")  
 
-新闻：News
-@RequestMapping(value = "/News")
-@RequestMapping(value = "/queryNews")
-@RequestMapping(value = "/addNews")
-@RequestMapping(value = "/deleteNews")
-@RequestMapping(value = "/editNews")
+新闻：News  
+@RequestMapping(value = "/News")  
+@RequestMapping(value = "/queryNews")  
+@RequestMapping(value = "/addNews")  
+@RequestMapping(value = "/deleteNews")  
+@RequestMapping(value = "/editNews")  
