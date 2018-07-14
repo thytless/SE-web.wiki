@@ -15,4 +15,25 @@
 @RequestMapping(value = "/queryGuidance")  
 @RequestMapping(value = "/addGuidance")  
 @RequestMapping(value = "/deleteGuidance")  
-@RequestMapping(value = "/editGuidance"）  
+@RequestMapping(value = "/editGuidance"） 
+
+解决方案：Solution  
+@RequestMapping(value = "/Solution")  
+@RequestMapping(value = "/querySolution")  
+@RequestMapping(value = "/addSolution")  
+@RequestMapping(value = "/deleteSolution")  
+@RequestMapping(value = "/editSolution")  
+
+联系我们：Contact
+@RequestMapping(value = "/contact")
+@RequestMapping(value = "/queryContact")
+@RequestMapping(value = "/addContact")
+@RequestMapping(value = "/deleteContact")
+@RequestMapping(value = "/editContact")
+
+新闻：News
+@RequestMapping(value = "/News")
+@RequestMapping(value = "/queryNews")
+@RequestMapping(value = "/addNews")
+@RequestMapping(value = "/deleteNews")
+@RequestMapping(value = "/editNews")
