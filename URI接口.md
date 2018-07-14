@@ -4,22 +4,23 @@
 
 成功案例：Case  
 返回所有
-`/home/case`
-根据id查询
-`/home/case/query`
-输入author,name,content，后端生成id
-`/manage/case/add`  
-根据id删除
-`/manage/case/delete`  
-根据id修改，输入editor,name,content
-`/manage/case/edit  `
+
+`/home/case` 
+根据id查询 
+`/home/case/query` 
+输入author,name,content，后端生成id 
+`/manage/case/add`   
+根据id删除 
+`/manage/case/delete`   
+根据id修改，输入editor,name,content 
+`/manage/case/edit  ` 
 
 服务中心：Guidance  
-`/home/guidance`
-`/home/guidance/query`  
-`/manage/guidance/add` 
-`/manage/guidance/delete`
-`/manage/guidance/edit` 
+`/home/guidance` 
+`/home/guidance/query`   
+`/manage/guidance/add`  
+`/manage/guidance/delete` 
+`/manage/guidance/edit`  
 
 解决方案：Solution  
 `/home/solution` 
